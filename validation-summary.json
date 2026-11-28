@@ -1,12 +1,12 @@
 {
   "passed": true,
-  "checked_at_utc": "2026-11-28T08:44:32.104053+00:00",
-  "file": "lineage-21.0-20261127-UNOFFICIAL-gta3xlwifi-arm64.zip",
-  "bytes": 914471146,
-  "build_incremental": "gta3xlwifi.arm64.20261127.194723",
-  "rom_zip_sha256": "cb902c61047cca3a23da924d7b0b63b0986e5200ed34be8357983dd79a1571c3",
+  "checked_at_utc": "2026-11-28T09:37:16.322436+00:00",
+  "file": "lineage-21.0-20261128-UNOFFICIAL-gta3xlwifi-arm64.zip",
+  "bytes": 914458518,
+  "build_incremental": "gta3xlwifi.arm64.20261128.090043",
+  "rom_zip_sha256": "9bc87b1bf79663eb7dd88029494a9fc9b1a791cf3d0fb1c709a4fdd99e38d80d",
   "architecture": "ARM64 with ARM32 app compatibility",
-  "scope": "LineageOS 24 fixes ported (ART CC dexpreopt, power-boost retry, SD card exFAT/adoptable) and LineageOS Updater OTA",
+  "scope": "20261127 build plus the OTA recovery-header helper identity for the ABGR TWRP; TWRP with corrected colours",
   "offline_checks": [
     "signatures",
     "physical_image_bounds",
@@ -32,5 +32,14 @@
   "persistent_signing_keys_unchanged": true,
   "updater_uri": "https://raw.githubusercontent.com/oddhap/lineageos21_gta3xlwifi/ota/{device}.json",
   "physically_tested_on_lineage21": false,
-  "owner_device_remains_on_lineage24": true
+  "owner_device_remains_on_lineage24": true,
+  "twrp_image": "twrp-3.7.1_12-gta3xlwifi-arm64-20261128.img",
+  "twrp_image_sha256": "947d409b9ffb819ab9920f5e5d468ba156c236dfc3a645020c1825ad1f7c9649",
+  "twrp_changed_files": [
+    "ramdisk-files.sha256sum",
+    "system/lib64/libminuitwrp.so"
+  ],
+  "twrp_ota_identity_sha256": "45344fd27769764622738f99d938ff3cce0d186764c7c23ddc872de292468bf0",
+  "recovery_header_helper_host_cases_passed": 14,
+  "twrp_physically_tested_on_lineage21": false
 }
