@@ -1,12 +1,12 @@
 {
   "passed": true,
-  "checked_at_utc": "2026-11-28T09:37:16.322436+00:00",
+  "checked_at_utc": "2026-11-28T13:16:45.970474+00:00",
   "file": "lineage-21.0-20261128-UNOFFICIAL-gta3xlwifi-arm64.zip",
-  "bytes": 914458518,
-  "build_incremental": "gta3xlwifi.arm64.20261128.090043",
-  "rom_zip_sha256": "9bc87b1bf79663eb7dd88029494a9fc9b1a791cf3d0fb1c709a4fdd99e38d80d",
+  "bytes": 914456065,
+  "build_incremental": "gta3xlwifi.arm64.20261128.104453",
+  "rom_zip_sha256": "a1c9fcfc4a834fd81f7967bd651fa9f606a1d50c0213db98864b9cd0c804ad2c",
   "architecture": "ARM64 with ARM32 app compatibility",
-  "scope": "20261127 build plus the OTA recovery-header helper identity for the ABGR TWRP; TWRP with corrected colours",
+  "scope": "first 20261128 build plus the e2fsck fix for Samsung FBE contexts (issue #6); TWRP unchanged",
   "offline_checks": [
     "signatures",
     "physical_image_bounds",
@@ -31,15 +31,21 @@
   "gapps_capacity_passed": true,
   "persistent_signing_keys_unchanged": true,
   "updater_uri": "https://raw.githubusercontent.com/oddhap/lineageos21_gta3xlwifi/ota/{device}.json",
-  "physically_tested_on_lineage21": false,
+  "physically_tested_on_lineage21": {
+    "build": "gta3xlwifi.arm64.20261128.104453 (same build, local test-key signature)",
+    "clean_install_with_mindthegapps": true,
+    "magisk_31_1_unclean_reboot_boot_fsck_repaired_nothing": true,
+    "lost_and_found_empty_user0_keys_present": true,
+    "addon_d_update_preservation": false,
+    "updater_ota_install": false
+  },
   "owner_device_remains_on_lineage24": true,
   "twrp_image": "twrp-3.7.1_12-gta3xlwifi-arm64-20261128.img",
   "twrp_image_sha256": "947d409b9ffb819ab9920f5e5d468ba156c236dfc3a645020c1825ad1f7c9649",
-  "twrp_changed_files": [
-    "ramdisk-files.sha256sum",
-    "system/lib64/libminuitwrp.so"
-  ],
   "twrp_ota_identity_sha256": "45344fd27769764622738f99d938ff3cce0d186764c7c23ddc872de292468bf0",
   "recovery_header_helper_host_cases_passed": 14,
-  "twrp_physically_tested_on_lineage21": false
+  "twrp_physically_tested_on_lineage21": false,
+  "e2fsck_sha256": "ad0821dd331c8f1c41bb53db912ea6d0840bf83334d0d617b7cf7e0675e48f4e",
+  "e2fsprogs_patch_sha256": "f6d36fc92402c546ed019d61c3669b5917809059f427f8ac59e427721456720c",
+  "issue6_report": "../issue6-e2fsck-20261128/README.md"
 }
