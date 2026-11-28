@@ -4,6 +4,8 @@ Unofficial Android 14 for Samsung Galaxy Tab A 10.1 (2019), **SM-T510 / gta3xlwi
 
 [Download the latest LineageOS 21 release](https://github.com/oddhap/lineageos21_gta3xlwifi/releases/tag/lineage-21.0-arm64-20261128-2) · [Installation](INSTALL.md)
 
+**Looking for TWRP?** All SM-T510 TWRP images, and which one goes with which ROM, are in [oddhap/twrp_gta3xlwifi](https://github.com/oddhap/twrp_gta3xlwifi).
+
 This repository hosts LineageOS 21 ARM64 downloads separately from LineageOS 24.
 The first release includes the signed ROM, ARM64 TWRP image and Odin AP archive,
 vbmeta, installation instructions and checksums. Stock vendor and its guarded
