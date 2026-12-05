@@ -2,7 +2,9 @@
 
 Unofficial Android 14 for Samsung Galaxy Tab A 10.1 (2019), **SM-T510 / gta3xlwifi only**, with ARM32 app support. SM-T515 is unsupported.
 
-[Download the latest LineageOS 21 release](https://github.com/oddhap/lineageos21_gta3xlwifi/releases/tag/lineage-21.0-arm64-20261128-2) · [Installation](INSTALL.md)
+[Download the latest LineageOS 21 release](https://github.com/oddhap/lineageos21_gta3xlwifi/releases/tag/lineage-21.0-arm64-20261205) · [Installation](INSTALL.md)
+
+The 5 December 2026 release updates the Android security patch to 2026-11-01 (official LineageOS 21 sync, unattended build); nothing else changes.
 
 **Looking for TWRP?** All SM-T510 TWRP images, and which one goes with which ROM, are in [oddhap/twrp_gta3xlwifi](https://github.com/oddhap/twrp_gta3xlwifi).
 
@@ -24,13 +26,13 @@ the 27 November build, LineageOS 21 adds built-in updates from this repository
 touch-boost and SD card (exFAT, adoptable storage) fixes from LineageOS 24, and
 keeps the 24 November Bluetooth headphone support. All 13 offline checks pass;
 physical confirmation on LineageOS 21 is pending.
-Framework security patch: **2026-10-01**.
+Framework security patch: **2026-11-01**.
 
 ## Sources
 
 - [Build manifests, patches and tools](https://github.com/oddhap/android_build_samsung_gta3xlwifi/tree/lineage-21.0-arm64)
 - [Device tree](https://github.com/oddhap/android_device_samsung_gta3xlwifi/tree/lineage-21.0-arm64)
 - [Kernel](https://github.com/oddhap/android_kernel_samsung_gta3xlwifi/tree/lineage-21.0)
-- [Validation reports](https://github.com/oddhap/android_build_samsung_gta3xlwifi/tree/lineage-21.0-arm64/reports/release-20261128-2)
+- [Validation reports](https://github.com/oddhap/android_build_samsung_gta3xlwifi/tree/lineage-21.0-arm64/reports/release-20261205)
 
 [Historical LineageOS 21 releases](https://github.com/oddhap/android_build_samsung_gta3xlwifi/releases) remain at their existing URLs. New LineageOS 21 releases are published here.
