@@ -1,6 +1,15 @@
 {
   "response": [
     {
+      "datetime": 1796717789,
+      "filename": "lineage-21.0-20261208-UNOFFICIAL-gta3xlwifi-arm64.zip",
+      "id": "6495dd44715c98f03af3c158a0797045c095bbe5880ed5d1dc9e7024b058343b",
+      "romtype": "UNOFFICIAL",
+      "size": 916281528,
+      "url": "https://github.com/oddhap/lineageos21_gta3xlwifi/releases/download/lineage-21.0-arm64-20261208/lineage-21.0-20261208-UNOFFICIAL-gta3xlwifi-arm64.zip",
+      "version": "21.0"
+    },
+    {
       "datetime": 1796493817,
       "filename": "lineage-21.0-20261205-UNOFFICIAL-gta3xlwifi-arm64.zip",
       "id": "70de57faa1fbac3be6961421b8cb36742078a54ca6a8a112db6fd43f83387a77",
@@ -16,15 +25,6 @@
       "romtype": "UNOFFICIAL",
       "size": 914456065,
       "url": "https://github.com/oddhap/lineageos21_gta3xlwifi/releases/download/lineage-21.0-arm64-20261128-2/lineage-21.0-20261128-UNOFFICIAL-gta3xlwifi-arm64.zip",
-      "version": "21.0"
-    },
-    {
-      "datetime": 1795856443,
-      "filename": "lineage-21.0-20261128-UNOFFICIAL-gta3xlwifi-arm64.zip",
-      "id": "9bc87b1bf79663eb7dd88029494a9fc9b1a791cf3d0fb1c709a4fdd99e38d80d",
-      "romtype": "UNOFFICIAL",
-      "size": 914458518,
-      "url": "https://github.com/oddhap/lineageos21_gta3xlwifi/releases/download/lineage-21.0-arm64-20261128/lineage-21.0-20261128-UNOFFICIAL-gta3xlwifi-arm64.zip",
       "version": "21.0"
     }
   ]
