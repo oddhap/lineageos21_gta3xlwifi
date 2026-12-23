@@ -1,12 +1,12 @@
 {
   "passed": true,
-  "checked_at_utc": "2026-12-08T08:54:59.438089+00:00",
-  "file": "lineage-21.0-20261208-UNOFFICIAL-gta3xlwifi-arm64.zip",
-  "bytes": 916281528,
-  "build_incremental": "gta3xlwifi.arm64.20261208.081629",
-  "rom_zip_sha256": "6495dd44715c98f03af3c158a0797045c095bbe5880ed5d1dc9e7024b058343b",
+  "checked_at_utc": "2026-12-23T16:55:05.493252+00:00",
+  "file": "lineage-21.0-20261222-UNOFFICIAL-gta3xlwifi-arm64.zip",
+  "bytes": 917221455,
+  "build_incremental": "gta3xlwifi.arm64.20261222.212107",
+  "rom_zip_sha256": "7ce8c4ac92abba2608eda477f8403eb291bcd398d6dd7536a7048e3479e74780",
   "architecture": "ARM64 with ARM32 app compatibility",
-  "scope": "security patch 2026-12-01: official LineageOS 21 sync (4 projects); unattended build, not hardware-tested",
+  "scope": "Wi-Fi Direct fix (issue 7) and official LineageOS 21 sync (17 projects); the fix was confirmed on a tablet by the reporter of issue 7",
   "offline_checks": [
     "signatures",
     "physical_image_bounds",
@@ -43,10 +43,23 @@
   "framework_security_patch": "2026-12-01",
   "upstream_manifest_commit": "da08fa4a730b6665ed30ea8e31c204fbb067835a",
   "upstream_projects_updated": [
-    "build/release",
+    "external/chromium-webview/patches",
+    "external/chromium-webview/prebuilt/arm",
+    "external/chromium-webview/prebuilt/arm64",
+    "external/chromium-webview/prebuilt/x86",
+    "external/chromium-webview/prebuilt/x86_64",
+    "packages/apps/Aperture",
+    "packages/apps/Dialer",
+    "packages/apps/LineageParts",
+    "vendor/apn",
+    "vendor/crowdin",
+    "lineage/charter",
+    "lineage/crowdin",
     "lineage/hudson",
     "lineage/wiki",
-    "lineage/mirror"
+    "lineage/mirror",
+    "lineage/scripts",
+    "system/ca-certificates"
   ],
   "physically_tested_on_lineage21": false
 }
